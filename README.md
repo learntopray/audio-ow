@@ -1,0 +1,1 @@
+Recorded chapters for Listen in Teach Us to Pray: one file per chapter of 1 Enoch, Jubilees and 2 Baruch in R. H. Charles's translations (public domain), read by a computer voice (Kokoro-82M, Apache-2.0), with the time each verse starts.
